@@ -1,0 +1,4 @@
+fastapi
+uvicorn
+python-multipart
+# Add specific MiniCPM-V dependencies here later, e.g., torch, transformers, etc.
